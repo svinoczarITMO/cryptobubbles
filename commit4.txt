@@ -1,0 +1,1 @@
+CRY-4: metrics settings (MC, price, 24 volume)
