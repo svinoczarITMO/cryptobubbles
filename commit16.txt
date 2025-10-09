@@ -1,0 +1,1 @@
+CRY-16: add total localization
